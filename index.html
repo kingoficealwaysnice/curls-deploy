@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curls Finisher — 100+ Beautiful CSS & Mathematical Canvas Loading Animations</title>
+  
+  <!-- Primary SEO Meta Tags -->
+  <meta name="title" content="Curls Finisher — 100+ Beautiful CSS & Mathematical Canvas Loading Animations">
+  <meta name="description" content="An exact, beautiful collection of 96 custom CSS spinners, loaders, dots, progress bars, and 12 interactive mathematical canvas curves. Rebrand of curls-loaders, fully customizable and copy-paste ready.">
+  <meta name="keywords" content="css loaders, spinners, mathematical curves, canvas animations, curls-finisher, web loaders, loading spinners, css spinners">
+  <meta name="author" content="Antigravity Team">
+  
+  <!-- Google Fonts: Inter & Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Global Header / Navbar -->
+  <nav class="navbar" id="app-navbar">
+    <a href="#/" class="navbar-logo" id="nav-logo-link">
+      <svg class="w-5 h-5 text-green-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+      </svg>
+      <span>curls-finisher</span>
+    </a>
+    
+    <div class="navbar-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input type="text" id="global-search-input" placeholder="Search 100+ loaders...">
+    </div>
+    
+    <div class="navbar-links">
+      <a href="#/loaders" id="nav-loaders">All Loaders</a>
+      <a href="#/equations" id="nav-equations">Equations</a>
+      <a href="#/docs" id="nav-docs">Docs</a>
+      <a href="https://github.com/kingoficealwaysnice" target="_blank" class="github-star" id="nav-github">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+        </svg>
+        <span>Star on GitHub</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Dynamic Page Workspace Container -->
+  <main id="app-view-container">
+    <!-- View elements are injected dynamically here by app.js -->
+  </main>
+
+  <!-- Global Toast Notification Alert -->
+  <div class="toast" id="clipboard-toast">
+    Code copied to clipboard!
+  </div>
+
+  <!-- Main JavaScript Controller -->
+  <script src="app.js"></script>
+</body>
+</html>
